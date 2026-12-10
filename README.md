@@ -14,6 +14,7 @@ etc.).
 |---|---|
 | `v8-test-ppc` | Build and test V8 changes on native PPC64 hardware (remote docker container) |
 | `v8-test-s390` | Build and test V8 changes on native IBM Z / s390x hardware |
+| `v8-jenkins-ci` | Check, inspect, and manage IBM V8 Jenkins CI jobs and build logs via `jcli_ibm` |
 | `cleanup-r0-ppc` | Replace explicit `r0` register usage with `UseScratchRegisterScope` in V8 PPC codegen, verify on hardware, and upload the CL |
 | `v8-upload` | Format, amend, and upload V8 CLs to Chromium Gerrit code review |
 | `v8-commit-message-checker-formater` | Check and fix V8 commit message formatting before upload |
